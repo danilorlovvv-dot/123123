@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #eee8de;
+  background: #100f0d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+html {
+  position: relative;
+  scroll-behavior: smooth;
+  background: #100f0d;
+  scrollbar-color: #6a625a #100f0d;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #100f0d;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.48'/%3E%3C/svg%3E");
+}
+
+.task-lamp {
+  -webkit-mask-image: radial-gradient(ellipse 105% 105% at 50% 100%, #000 55%, rgba(0, 0, 0, 0.88) 68%, transparent 100%);
+  mask-image: radial-gradient(ellipse 105% 105% at 50% 100%, #000 55%, rgba(0, 0, 0, 0.88) 68%, transparent 100%);
+}
+
+.display-font,
+.display-font * {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.hero-display {
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+::selection {
+  color: #100f0d;
+  background: #c96133;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
